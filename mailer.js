@@ -10,7 +10,7 @@ export async function sendMail(email, subject, message){
         port: 465,
         secure: true,
         auth: {
-            user: 'allhailsoth@gmail.com',
+            user: process.env.MAIL_EMAIL,
             pass: process.env.MAIL_ACCESS
         }
     })
