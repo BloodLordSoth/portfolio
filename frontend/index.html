@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BloodLordSoth's Portfolio Site</title>
+    <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+
+    <header>
+        <div id="inside">
+            <h2>BloodLordSoth</h2>
+        </div>
+        <nav>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+            <a href="#link">Links</a>
+            <a href="#services">Services</a>
+        </nav>
+    </header>
+    <div id="header2"></div>
+
+    <main>
+        <div id="container">
+            <div id="imgbox"><img width="319" height="300" src="./assets/soth.png"/></div>
+            <div id="textbox">
+                <p id="type">C:\> Loading... <p id="tag"> |</p></p>
+            </div>
+        </div>
+    </main>
+
+    <h1 id="link">Links</h1>
+    <section id="linkbox">
+        <div id="linkdivs">
+            <div><img id="pic1" src="./assets/github.png"/></div>
+            <div><img id="pic2" src="./assets/youtube.png"/></div>
+            <div><img id="pic3" src="./assets/bootdev.jpg"/></div>
+        </div>
+    </section>
+
+    <section>
+        <form id="form">
+            <h1>Contact</h1>
+            <div id="contact">
+                <label for="email">Email</label>
+                <input type="text" autocomplete="off" id="email" placeholder="Email"/>
+                <label for="subject">Subject</label>
+                <input type="text" autocomplete="off" id="subject" placeholder="Subject"/>
+                <label for="message">Message</label>
+                <textarea type="text" autocomplete="off" id="message" placeholder="Type Message.."></textarea>
+                <button id="btn1" type="submit">Send</button>
+                <p id="succeed">Message has been sent!</p>
+            </div>
+        </form>
+    </section>
+
+    <div id="footer2"></div>
+    <footer>
+        <script>document.write(new Date(Date.now()))</script>
+    </footer>
+
+</body>
+</html>
+<script src="./main.js"></script>
